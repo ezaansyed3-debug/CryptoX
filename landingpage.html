@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoX</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<style>
+    .navbar {
+        background-color: #0D0D1A;
+    }
+
+    .nav-link {
+        color: white;
+    }
+
+    .custom-shape-divider-bottom-1778928030 {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        overflow: hidden;
+        line-height: 0;
+        transform: rotate(180deg);
+    }
+
+    .custom-shape-divider-bottom-1778928030 svg {
+        position: relative;
+        display: block;
+        width: calc(100% + 1.3px);
+        height: 49px;
+        transform: rotateY(180deg);
+    }
+
+    .custom-shape-divider-bottom-1778928030 .shape-fill {
+        fill: #FFFFFF;
+    }
+</style>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+
+            <a class="navbar-brand d-flex align-items-center gap-2 text-white" href="#">
+                <svg width="28" height="28" viewBox="0 0 100 100">
+                    <defs>
+                        <linearGradient id="hexGrad" x1="0" y1="0" x2="100" y2="100" gradientUnits="userSpaceOnUse">
+                            <stop offset="0%" stop-color="#9B59B6" />
+                            <stop offset="100%" stop-color="#3498DB" />
+                        </linearGradient>
+                    </defs>
+                    <polygon points="50,5 93,27.5 93,72.5 50,95 7,72.5 7,27.5" fill="none" stroke="url(#hexGrad)"
+                        stroke-width="8" />
+                </svg>
+                CryptoX
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto d-flex align-items-center gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Pricing</a>
+                    </li>
+                </ul>
+                <button class="btn ms-3"
+                    style="background: linear-gradient(90deg, #9B59B6, #3498DB); color: white; border: none; padding: 7px 20px; border-radius: 6px;">Sign
+                    Up</button>
+            </div>
+
+        </div>
+    </nav>
+    <div class="hero d-flex flex-column justify-content-center align-items-center text-center position-relative"
+        style="background: linear-gradient(135deg, #0D0D1A 0%, #1a0533 55%, #0d1a33 100%); min-height: 80vh;">
+
+        <span class="px-3 py-1 rounded-pill mb-3"
+            style="background: rgba(155,89,182,0.15); border: 1px solid rgba(155,89,182,0.3); color: #9B59B6; font-size: 13px;">
+            Pakistan's #1 Crypto Exchange
+        </span>
+
+        <h1 class="text-white fw-bold mb-3 " style="font-size: 42px;">Buy. Sell. Trade Crypto</h1>
+        <p style="color: rgba(255,255,255,0.6); max-width: 480px; font-size: 16px;">Fast, secure, and simple. Start
+            trading Bitcoin, Ethereum & more in minutes.</p>
+        <div class="d-flex gap-3 mt-5">
+            <button class="btn"
+                style="background: linear-gradient(90deg, #9B59B6, #3498DB); color: white; border: none; padding: 10px 28px;">Start
+                Trading</button>
+
+            <button class="btn"
+                style="background: transparent; color: white; border: 1px solid rgba(255,255,255,0.3); padding: 10px 28px;">Learn
+                More</button>
+        </div>
+        <div class="custom-shape-divider-bottom-1778928030">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+    </div>
+    <div class="container mt-5">
+        <h2 class="text-center">Live Prices</h2>
+        <p class="text-center">Real-time crypto rates — updated every second</p>
+        <div class="row p-4">
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div style="background: #FFF8E1; padding: 30px; text-align: center;">
+                        <p style="font-size: 40px; margin: 0;">₿</p>
+                        <p style="font-weight: bold; margin: 8px 0 0;">Bitcoin</p>
+                        <p style="color: grey; font-size: 13px; margin: 0;">BTC</p>
+                    </div>
+                    <div class="card-body">
+                        <p style="font-weight: bold; font-size: 18px;">$67,200</p>
+                        <p style="color: #27AE60;">+2.4% today</p>
+                        <button class="btn w-100" style="background: #6A0DAD; color: white; border: none;">Buy
+                            BTC</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div style="background: #E8F4FD; padding: 30px; text-align: center;">
+                        <p style="font-size: 40px; margin: 0;">Ξ</p>
+                        <p style="font-weight: bold; margin: 8px 0 0;">Ethereum</p>
+                        <p style="color: grey; font-size: 13px; margin: 0;">ETH</p>
+                    </div>
+                    <div class="card-body">
+                        <p style="font-weight: bold; font-size: 18px;">$3,100</p>
+                        <p style="color: #27AE60;">+1.8% today</p>
+                        <button class="btn w-100" style="background: #6A0DAD; color: white; border: none;">Buy
+                            ETH</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card">
+                    <div style="background: #E8F8F5; padding: 30px; text-align: center;">
+                        <p style="font-size: 40px; margin: 0;">◎</p>
+                        <p style="font-weight: bold; margin: 8px 0 0;">Solana</p>
+                        <p style="color: grey; font-size: 13px; margin: 0;">SOL</p>
+                    </div>
+                    <div class="card-body">
+                        <p style="font-weight: bold; font-size: 18px;">$180</p>
+                        <p style="color: #27AE60;">+5.2% today</p>
+                        <button class="btn w-100" style="background: #6A0DAD; color: white; border: none;">Buy
+                            SOL</button>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
+</body>
+
+</html>
